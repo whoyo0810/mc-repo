@@ -2,8 +2,8 @@
   "minimumVersion": 1,
   "packages": [
     {
-      "title": "Test Launcher",
       "name": "Test_Launcher",
+      "title": "Test Launcher",
       "version": "1.0",
       "location": "new_pack.json",
       "priority": 0
